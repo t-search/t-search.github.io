@@ -28,12 +28,12 @@ a{color:var(--enji)}
 /* ヘッダー */
 header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
-.mini{display:flex;align-items:flex-end;gap:0;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:.8}
+.mini{display:flex;align-items:flex-end;gap:0;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:.8;padding-bottom:4px;border-bottom:1px solid var(--gray)}
 .mini .t{color:var(--enji);font-size:30px}
-.mini .s{color:var(--sumi);font-size:17px;letter-spacing:.22em;margin-left:.034em}
+.mini .s{color:var(--sumi);font-size:17px;letter-spacing:.22em;margin-left:.034em;margin-right:-.22em}
 nav{display:flex;gap:20px;font-size:15px;font-weight:500}
 nav a{color:var(--gray2);text-decoration:none}
-@media (max-width:600px){.hd{flex-wrap:nowrap;gap:10px;padding:10px 14px}.mini .t{font-size:24px}.mini .s{font-size:13px;letter-spacing:.18em}nav{gap:10px;font-size:12px;white-space:nowrap}}
+@media (max-width:600px){.hd{flex-wrap:nowrap;gap:10px;padding:10px 14px}.mini .t{font-size:24px}.mini .s{font-size:13px;letter-spacing:.18em;margin-right:-.18em}nav{gap:10px;font-size:12px;white-space:nowrap}}
 
 /* ロゴ（見出し部分） */
 .hero{padding-top:64px;padding-bottom:56px;display:flex;justify-content:center}
@@ -128,8 +128,8 @@ footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;justify-content:s
       </div>
       <p>パックの残数を確認しながら、喫煙本数を管理できる直感型アプリです。基本機能は無料、プレミアムは500円。</p>
       <div class="btns">
-        <a class="btn main" href="https://t-search.github.io/pack-view/intro.html">紹介ページを見る</a>
-        <a class="btn sub" href="https://t-search.github.io/pack-view/">アプリを開く</a>
+        <a class="btn main" href="https://t-search.github.io/pack-view/intro.html" target="_blank" rel="noopener">紹介ページを見る</a>
+        <a class="btn sub" href="https://t-search.github.io/pack-view/" target="_blank" rel="noopener">アプリを開く</a>
       </div>
     </article>
 
@@ -181,7 +181,7 @@ footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;justify-content:s
 </section>
 
 <footer>
-  <div class="wrap"><span>© T-search　ver 2026.11.28e</span></div>
+  <div class="wrap"><span>© T-search　ver 2026.11.29</span></div>
 </footer>
 
 </body>
