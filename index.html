@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-search App Studio｜アプリ工房</title>
+<meta name="description" content="T-search が作った、スマートフォンで使えるアプリを紹介します。インストール不要で、ブラウザからすぐに使えます。">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="T-search">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="T-search">
+<meta property="og:title" content="T-search App Studio｜アプリ工房">
+<meta property="og:description" content="T-search が作った、スマートフォンで使えるアプリを紹介します。インストール不要で、ブラウザからすぐに使えます。">
+<meta property="og:url" content="https://t-search.github.io/">
+<meta property="og:image" content="https://t-search.github.io/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--enji:#aa003e;--sumi:#2c2c2a;--gray:#888780;--gray2:#5f5e5a;--line:#e4e3de;--bg2:#f7f6f3}
+*{box-sizing:border-box}
+html{text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--sumi);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.7}
+a{color:var(--enji)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:24px;padding-right:24px}
+
+/* ヘッダー */
+header{border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+.mini{display:flex;align-items:flex-end;gap:6px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:.8}
+.mini .t{color:var(--enji);font-size:30px}
+.mini .s{color:var(--sumi);font-size:17px;letter-spacing:.22em}
+nav{display:flex;gap:20px;font-size:15px;font-weight:500}
+nav a{color:var(--gray2);text-decoration:none}
+
+/* ロゴ（見出し部分） */
+.hero{padding-top:64px;padding-bottom:56px;display:flex;justify-content:center}
+.logo{display:inline-flex;flex-direction:column;align-items:stretch;font-family:Arial,Helvetica,"Hiragino Sans","Yu Gothic",sans-serif}
+.logo .top{display:flex;align-items:flex-end;gap:clamp(8px,1.8vw,26px);padding-bottom:clamp(6px,.8vw,12px);border-bottom:1px solid var(--gray)}
+.logo .t{font-size:clamp(76px,14vw,200px);font-weight:700;color:var(--enji);line-height:.78}
+.logo .s{font-size:clamp(44px,8.2vw,118px);font-weight:700;color:var(--sumi);letter-spacing:.22em;line-height:.8;margin-right:-.22em}
+.logo .sub{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:clamp(14px,2vw,30px)}
+.logo .en{font-size:clamp(22px,3.8vw,54px);font-weight:400;color:var(--gray);line-height:1.2}
+.logo .jp{font-size:clamp(17px,2.9vw,42px);color:var(--gray2);font-weight:500;line-height:1.3}
+.lead{margin:0 auto;max-width:620px;text-wrap:balance;text-align:center;font-size:16px;color:var(--gray2);padding-bottom:56px}
+
+/* アプリ一覧 */
+.sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#apps{padding-top:56px;padding-bottom:64px}
+h2{margin:0 0 28px;font-size:24px;font-weight:900;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:6px;height:24px;background:var(--enji)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;align-items:stretch}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.top2{display:flex;align-items:center;gap:14px}
+.ic{width:64px;height:64px;border-radius:16px;flex:0 0 64px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;background:var(--sumi);color:#fff}
+.ttl{display:flex;flex-direction:column}
+.ttl b{font-size:20px;font-weight:900}
+.ttl span{font-size:14px;color:var(--gray2);white-space:nowrap}
+.badge{margin-left:auto;align-self:flex-start;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap;color:var(--gray2);background:#ecebe6}
+.badge.on{color:var(--enji);background:#f8e5ec}
+.card p{margin:0;font-size:15px;color:#3d3d3a}
+.btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.btn{flex:1 1 160px;white-space:nowrap;text-align:center;font-weight:700;text-decoration:none;border-radius:10px;padding:12px 14px;font-size:15px}
+.btn.main{background:var(--enji);color:#fff}
+.btn.sub{border:1px solid #cfcec8;color:var(--sumi);padding:11px 14px}
+.btn.soon{border:1px dashed #cfcec8;color:var(--gray2);padding:11px 14px}
+
+/* 制作のご依頼 */
+#order{padding-top:56px;padding-bottom:64px}
+#order .intro{margin:0 0 28px;font-size:16px;color:#3d3d3a;max-width:720px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-bottom:36px}
+.feat div{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.feat b{display:block;font-size:16px;margin-bottom:4px}
+.feat span{font-size:14px;color:var(--gray2)}
+h3{margin:0 0 14px;font-size:18px;font-weight:900}
+.flow{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;counter-reset:f}
+.flow li{counter-increment:f;display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;font-weight:700}
+.flow li::before{content:counter(f);flex:0 0 32px;height:32px;border-radius:50%;background:var(--enji);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.price{margin:0 0 28px;font-size:15px;color:#3d3d3a}
+.price b{font-size:16px;color:var(--sumi)}
+.btn.wide{display:inline-block;flex:none;padding:13px 28px}
+
+/* お問い合わせ */
+#contact{padding-top:56px;padding-bottom:64px}
+#contact h2{margin-bottom:12px}
+#contact p{margin:0;font-size:15px;color:#3d3d3a}
+#contact .addr{margin-top:20px}
+
+footer{background:var(--sumi);color:#b9b8b2;font-size:13px}
+footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="mini" href="#top" aria-label="T-search トップへ"><span class="t">T</span><span class="s">-SEARCH</span></a>
+    <nav aria-label="ページ内">
+      <a href="#apps">アプリ一覧</a>
+      <a href="#order">制作のご依頼</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<section id="top">
+  <div class="wrap hero">
+    <h1 class="logo" style="margin:0" aria-label="T-search App Studio アプリ工房">
+      <span class="top"><span class="t">T</span><span class="s">-SEARCH</span></span>
+      <span class="sub"><span class="en">App Studio</span><span class="jp">アプリ工房</span></span>
+    </h1>
+  </div>
+  <p class="lead wrap">T-search が作った、スマートフォンで使えるアプリを紹介します。インストール不要で、ブラウザからすぐに使えます。</p>
+</section>
+
+<div class="sec">
+<section class="wrap" id="apps">
+  <h2>アプリ一覧</h2>
+  <div class="grid">
+
+    <article class="card">
+      <div class="top2">
+        <img class="ic" src="https://t-search.github.io/pack-view/icon.png" alt="Pack View のアイコン" style="background:none">
+        <div class="ttl"><b>Pack View</b><span>喫煙管理アプリ</span></div>
+        <span class="badge on">公開中</span>
+      </div>
+      <p>パックの残数を確認しながら、喫煙本数を管理できる直感型アプリです。基本機能は無料、プレミアムは500円。</p>
+      <div class="btns">
+        <a class="btn main" href="https://t-search.github.io/pack-view/intro.html">紹介ページを見る</a>
+        <a class="btn sub" href="https://t-search.github.io/pack-view/">アプリを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="top2">
+        <div class="ic" aria-hidden="true">PP</div>
+        <div class="ttl"><b>Pick Pon</b><span>抽選・組み分けアプリ</span></div>
+        <span class="badge">準備中</span>
+      </div>
+      <p>ゴルフの組み分けや席決めを、ガラポン風の抽選で楽しく決められるアプリです。</p>
+      <div class="btns"><span class="btn soon">近日公開</span></div>
+    </article>
+
+    <article class="card">
+      <div class="top2">
+        <div class="ic" aria-hidden="true">PL</div>
+        <div class="ttl"><b>Pit Log</b><span>燃費記録アプリ</span></div>
+        <span class="badge">準備中</span>
+      </div>
+      <p>給油の記録と燃費の計算を、レシートの写真からかんたんに残せるアプリです。</p>
+      <div class="btns"><span class="btn soon">近日公開</span></div>
+    </article>
+
+  </div>
+</section>
+</div>
+
+<section class="wrap" id="order">
+  <h2>アプリ制作のご依頼</h2>
+  <p class="intro">「こんなアプリがあったら便利なのに」を形にします。スマートフォンで使える、小さく使いやすいアプリを制作します。</p>
+  <div class="feat">
+    <div><b>インストール不要</b><span>ブラウザで開いて、ホーム画面に追加するだけで使えます。</span></div>
+    <div><b>記録・集計・抽選など</b><span>日々の記録、数や金額の集計、組み分けの抽選など、身近な用途に合わせて作ります。</span></div>
+  </div>
+  <h3>ご依頼の流れ</h3>
+  <ol class="flow">
+    <li>ご相談</li>
+    <li>お見積り</li>
+    <li>制作</li>
+    <li>公開・お渡し</li>
+  </ol>
+  <p class="price">料金の目安：<b>お見積り無料・内容に応じてご相談</b></p>
+  <a class="btn main wide" href="#contact">お問い合わせはこちら</a>
+</section>
+
+<section class="wrap" id="contact">
+  <h2>お問い合わせ</h2>
+  <p>アプリについてのご質問・ご感想、制作のご相談は、こちらまでお寄せください。</p>
+  <p class="addr"><a class="btn main wide" href="https://docs.google.com/forms/d/e/1FAIpQLSf2darH0Srtrm3kkn-Qs5b2RIhjUrjES2CgukPWN5OzsNVTAQ/viewform" target="_blank" rel="noopener">お問い合わせフォームを開く</a></p>
+</section>
+
+<footer>
+  <div class="wrap"><span>© T-search　ver 2026.11.28</span><span>App Studio｜アプリ工房</span></div>
+</footer>
+
+</body>
+</html>
