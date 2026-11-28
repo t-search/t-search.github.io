@@ -20,19 +20,20 @@
 <style>
 :root{--enji:#aa003e;--sumi:#2c2c2a;--gray:#888780;--gray2:#5f5e5a;--line:#e4e3de;--bg2:#f7f6f3}
 *{box-sizing:border-box}
-html{text-size-adjust:100%;-webkit-text-size-adjust:100%}
+html{text-size-adjust:100%;-webkit-text-size-adjust:100%;scroll-padding-top:80px}
 body{margin:0;background:#fff;color:var(--sumi);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.7}
 a{color:var(--enji)}
 .wrap{max-width:1080px;margin:0 auto;padding-left:24px;padding-right:24px}
 
 /* ヘッダー */
-header{border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
 .mini{display:flex;align-items:flex-end;gap:6px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:.8}
 .mini .t{color:var(--enji);font-size:30px}
 .mini .s{color:var(--sumi);font-size:17px;letter-spacing:.22em}
 nav{display:flex;gap:20px;font-size:15px;font-weight:500}
 nav a{color:var(--gray2);text-decoration:none}
+@media (max-width:600px){.hd{flex-wrap:nowrap;gap:10px;padding:10px 14px}.mini .t{font-size:24px}.mini .s{font-size:13px;letter-spacing:.18em}nav{gap:10px;font-size:12px;white-space:nowrap}}
 
 /* ロゴ（見出し部分） */
 .hero{padding-top:64px;padding-bottom:56px;display:flex;justify-content:center}
