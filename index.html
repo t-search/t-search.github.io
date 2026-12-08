@@ -84,6 +84,15 @@ h3{margin:0 0 14px;font-size:18px;font-weight:900}
 
 /* お問い合わせ */
 #contact{padding-top:56px;padding-bottom:64px}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-bottom:36px}
+.samples a{display:block;border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;text-decoration:none;color:var(--sumi)}
+.samples a:hover{border-color:var(--enji)}
+.samples b{display:block;font-size:16px;margin-bottom:4px}
+.samples span{display:block;font-size:14px;color:var(--gray2)}
+.samples em{display:inline-block;margin-top:8px;font-style:normal;font-size:14px;font-weight:700;color:var(--enji)}
+#web{padding-top:0;padding-bottom:64px}
+#web .intro{margin:0 0 28px;font-size:16px;color:#3d3d3a;max-width:720px}
+#web .note{font-size:13px;color:var(--gray2);margin:-20px 0 28px}
 #contact h2{margin-bottom:12px}
 #contact p{margin:0;font-size:15px;color:#3d3d3a}
 #contact .addr{margin-top:20px}
@@ -175,14 +184,37 @@ footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;justify-content:s
   <p class="price">料金の目安：<b>お見積り無料・内容に応じてご相談</b></p>
 </section>
 
+<section class="wrap" id="web">
+  <h2>ホームページ制作のご依頼</h2>
+  <p class="intro">お店や事務所を紹介するホームページを制作します。メニュー・営業時間・地図・会社概要など、伝えたいことを見やすくまとめます。</p>
+  <h3>制作の見本</h3>
+  <div class="samples">
+    <a href="https://tsearch-hp-sample.netlify.app/yakisoba/" target="_blank" rel="noopener"><b>やきそば処 こてや</b><span>飲食店・1ページ — メニュー・営業時間・地図</span><em>見本を見る →</em></a>
+    <a href="https://tsearch-hp-sample.netlify.app/koumuten/" target="_blank" rel="noopener"><b>ひのき堂工務店</b><span>工務店・2ページ — 事業内容・施工事例・会社概要</span><em>見本を見る →</em></a>
+  </div>
+  <p class="note">※ 見本のお店・会社は架空です。</p>
+  <div class="feat">
+    <div><b>維持費をおさえて</b><span>公開の場所は無料プランから始められます。専用アドレス（〇〇.com）を使う場合は、その登録料だけ年ごとにかかります。</span></div>
+    <div><b>サイトはお客さまのもの</b><span>公開先のアカウントやアドレスは、お客さまのお名前で用意します。</span></div>
+  </div>
+  <h3>ご依頼の流れ</h3>
+  <ol class="flow">
+    <li>ご相談</li>
+    <li>お見積り</li>
+    <li>制作</li>
+    <li>公開・お渡し</li>
+  </ol>
+  <p class="price">料金の目安：<b>お見積り無料・内容に応じてご相談</b></p>
+</section>
+
 <section class="wrap" id="contact">
   <h2>お問い合わせ</h2>
-  <p>アプリについてのご質問・ご感想、制作のご相談は、こちらまでお寄せください。</p>
+  <p>アプリについてのご質問・ご感想、アプリやホームページ制作のご相談は、こちらまでお寄せください。</p>
   <p class="addr"><a class="btn main wide" href="https://docs.google.com/forms/d/e/1FAIpQLSf2darH0Srtrm3kkn-Qs5b2RIhjUrjES2CgukPWN5OzsNVTAQ/viewform" target="_blank" rel="noopener">お問い合わせフォームを開く</a></p>
 </section>
 
 <footer>
-  <div class="wrap"><span>© T-search　ver 2026.12.08</span></div>
+  <div class="wrap"><span>© T-search　ver 2026.12.08b</span></div>
 </footer>
 
 </body>
